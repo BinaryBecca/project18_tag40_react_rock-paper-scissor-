@@ -1,69 +1,69 @@
-# React + TypeScript + Vite
+# ✊✋✌️ Rock Paper Scissor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and fun Rock Paper Scissor game built with React and TypeScript. Play against Micky Mouse and test your luck!
 
-Currently, two official plugins are available:
+## 📖 About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This is a classic Rock Paper Scissor game where you compete against Micky Mouse (the computer). Make your choice, and see if you can beat Micky's random selection!
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- 🎮 **Play Against Computer** - Challenge Micky Mouse in classic rock-paper-scissor gameplay
+- 🎲 **Random Computer Choice** - Each round features a new random computer selection
+- 📊 **Instant Results** - See the outcome immediately after each round
+- 🔄 **Reset Game** - Start a new game anytime with the reset button
+- 📱 **Responsive Design** - Play on any device with mobile-friendly design
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠️ Tech Stack
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+- React 19 with TypeScript
+- Tailwind CSS for styling
+- Vite as build tool
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🚀 Getting Started
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Installation
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+1. **Clone and navigate to the project**
+   ```bash
+   cd project18_tag40_react_rock-paper-scissor
+   ```
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production**
+   ```bash
+   npm run build
+   ```
+
+## 📄 Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## 🎯 How to Play
+
+1. Choose your option: Rock, Paper, or Scissor
+2. Micky Mouse will automatically make a random choice
+3. See the result - Did you win, lose, or draw?
+4. Click Reset to play again
+
+## 🎮 Game Rules
+
+- Rock beats Scissor
+- Scissor beats Paper
+- Paper beats Rock
+
+---
+
+Made with 💜
